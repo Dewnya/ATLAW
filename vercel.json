@@ -2,6 +2,8 @@
   "cleanUrls": true,
   "redirects": [
     { "source": "/our-people/:slug*", "destination": "/team", "statusCode": 301 },
+    { "source": "/our-team", "destination": "/team", "statusCode": 301 },
+    { "source": "/-Haus", "destination": "/", "statusCode": 301 },
     { "source": "/personal-injury/personal-injury/:city", "destination": "/personal-injury/:city", "statusCode": 301 },
     { "source": "/practice-areas/personal-injury", "destination": "/personal-injury", "statusCode": 301 },
     { "source": "/practice-areas/auto-accidents", "destination": "/personal-injury/auto-accidents", "statusCode": 301 },
