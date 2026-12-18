@@ -60,8 +60,7 @@ export async function render(url: string): Promise<RenderResult> {
 }
 
 /** Pages with no content import that the app always serves (App.tsx routes). */
-const STATIC_ROUTES = ["/", "/about", "/team", "/contact", "/areas-served", "/news", "/blog", "/privacy", "/terms", "/site-map"];
-
+const STATIC_ROUTES = ["/", "/about", "/team", "/contact", "/areas-served", "/news", "/privacy", "/terms", "/site-map"];
 /**
  * Every indexable URL, deduplicated: the static pages, the news posts, every
  * practice page, resource guide and city page with imported copy, and the
