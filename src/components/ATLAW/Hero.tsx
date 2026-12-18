@@ -104,12 +104,15 @@ export const Hero = (): JSX.Element => {
 
         <div className="relative z-10 flex flex-1 items-end justify-center lg:basis-[45%]">
          <img
-                alt="Dewnya Bazzi, ATLAW founder and CEO"
-                className="relative z-10 h-full w-full object-cover object-[center_12%] grayscale contrast-[1.06]"
-                decoding="async"
-                loading="eager"
-                src="/assets/dewnya-chair-portrait.avif"
-              />
+          src="/assets/hero/dewnya-founder-cutout.avif"     
+          alt="Dewnya Bazzi, ATLAW Founder and CEO"
+          width={1037}
+          height={941}
+          decoding="async"
+          loading="eager"
+          fetchPriority="high"
+          className="relative z-10 w-full h-full object-contain object-bottom drop-shadow-[0_24px_48px_rgba(0,0,0,0.45)]"
+        />
         </div>
       </div>
 
