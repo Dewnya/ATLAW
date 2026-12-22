@@ -5,6 +5,7 @@ import { HelmetProvider, type HelmetServerState } from "react-helmet-async";
 import { App } from "./App";
 import { cityContentPages, hasPracticeContent } from "./content";
 import { newsPosts } from "./data/news";
+import { blogPosts } from "./data/blog";
 import { practicesWithPages } from "./data/practice/pages";
 import { cityPageHref, practiceHref } from "./data/practice/pi/registry";
 import { resourceHref, resourceRegistry } from "./data/resources";
@@ -60,7 +61,6 @@ export async function render(url: string): Promise<RenderResult> {
 
 /** Pages with no content import that the app always serves (App.tsx routes). */
 const STATIC_ROUTES = ["/", "/about", "/team", "/contact", "/areas-served", "/news", "/privacy", "/terms", "/site-map"];
-
 /**
  * Every indexable URL, deduplicated: the static pages, the news posts, every
  * practice page, resource guide and city page with imported copy, and the
@@ -72,6 +72,7 @@ export function prerenderRoutes(): string[] {
   return [...new Set([
     ...STATIC_ROUTES,
     ...newsPosts.map((n) => `/news/${n.slug}`),
+    ...blogPosts.map((p) => `/blog/${p.slug}`),
     ...practicesWithPages().map((p) => practiceHref(p.slug)),
     ...resourceRegistry.filter((r) => hasPracticeContent(r.slug)).map((r) => resourceHref(r.slug)),
     ...cityContentPages().map((p) => cityPageHref(p.practice, p.city)),

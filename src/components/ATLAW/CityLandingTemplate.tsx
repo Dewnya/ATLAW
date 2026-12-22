@@ -169,10 +169,12 @@ export const CityHero = ({ practice, city, heroTitle, section = "personal-injury
         className="pi-reveal relative mt-12 aspect-[16/7] w-full overflow-hidden rounded-[18px] md:mt-14"
         style={{ animationDelay: "420ms" }}
       >
-        <img
+       <img
           alt={`${city.name}, ${city.county}`}
           className="h-full w-full object-cover"
-          loading="lazy"
+          decoding="async"
+          fetchPriority="high"
+          loading="eager"
           src={cityPhoto(city.slug)}
         />
         <div

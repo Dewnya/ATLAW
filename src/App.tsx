@@ -18,6 +18,8 @@ const CityHubPage = lazy(() => import("./screens/CityHubPage").then((m) => ({ de
 const ResourcePage = lazy(() => import("./screens/ResourcePage").then((m) => ({ default: m.ResourcePage })));
 const NewsPage = lazy(() => import("./screens/NewsPage").then((m) => ({ default: m.NewsPage })));
 const NewsPostPage = lazy(() => import("./screens/NewsPostPage").then((m) => ({ default: m.NewsPostPage })));
+const BlogPage = lazy(() => import("./screens/BlogPage").then((m) => ({ default: m.BlogPage })));
+const BlogPostPage = lazy(() => import("./screens/BlogPostPage").then((m) => ({ default: m.BlogPostPage })));
 const PrivacyPolicyPage = lazy(() => import("./screens/PrivacyPolicyPage").then((m) => ({ default: m.PrivacyPolicyPage })));
 const TermsOfUsePage = lazy(() => import("./screens/TermsOfUsePage").then((m) => ({ default: m.TermsOfUsePage })));
 const SiteMapPage = lazy(() => import("./screens/SiteMapPage").then((m) => ({ default: m.SiteMapPage })));
@@ -40,6 +42,8 @@ export const App = (): JSX.Element => (
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/news" element={<NewsPage />} />
       <Route path="/news/:slug" element={<NewsPostPage />} />
+      <Route path="/blog" element={<BlogPage />} />
+<Route path="/blog/:slug" element={<BlogPostPage />} />
       <Route path="/privacy" element={<PrivacyPolicyPage />} />
       <Route path="/terms" element={<TermsOfUsePage />} />
       <Route path="/site-map" element={<SiteMapPage />} />
