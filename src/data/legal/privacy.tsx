@@ -17,7 +17,7 @@ const INK_SOFT = "#3A4A63";
 const STONE = "#7A7466";
 
 export const EMAIL = "info@atlawgroup.com";
-export const LAST_UPDATED = "June 26, 2026";
+export const LAST_UPDATED = "December 22, 2026";
 
 export type Section = {
   id: string;
@@ -52,36 +52,11 @@ const CrossLink = ({
   </span>
 );
 
-const DraftingNote = ({ children }: { children: React.ReactNode }): JSX.Element => (
-  <p
-    className="rounded-md border border-dashed px-4 py-3 font-sans text-[14px] leading-[1.6]"
-    style={{
-      borderColor: "rgba(201,162,75,0.55)",
-      backgroundColor: "rgba(201,162,75,0.06)",
-      color: STONE,
-    }}
-  >
-    <span
-      className="mr-2 inline-block font-semibold uppercase tracking-[0.16em]"
-      style={{ color: GOLD, fontSize: "10.5px" }}
-    >
-      Drafting note
-    </span>
-    {children}
-  </p>
-);
-
 const cookieRows = [
   {
-    name: "__session",
-    purpose: "Keeps the site functioning during a visit (login state, preferences)",
-    duration: "Session",
-    type: "Essential",
-  },
-  {
-    name: "_ga / _ga_*",
-    purpose: "Google Analytics — anonymous page-view and device-type measurement",
-    duration: "2 years",
+    name: "_ga / _ga_LFHZ1BS835",
+    purpose: "Google Analytics 4 - aggregated page-view, session, and device-type measurement",
+    duration: "Up to 2 years",
     type: "Analytics",
   },
 ];
@@ -208,21 +183,33 @@ export const sections: Section[] = [
     indexLabel: "Cookies & analytics",
     title: "Cookies & analytics",
     summary:
-      "We use a small set of cookies to make the site work and to understand how it's used. You can control them.",
+      "We use a small set of cookies to understand how the site is used. You can control them.",
     paragraphs: [],
     body: (
       <div className="space-y-5">
         <p className="font-serifDisplay text-[16px] leading-[1.65]" style={{ color: INK_SOFT }}>
           Cookies are small text files stored on your device when you visit a website. We use cookies
-          for essential site functionality and anonymous analytics. You can control cookies through your
-          browser settings — most browsers allow you to block or delete cookies. Note that disabling
-          essential cookies may affect site functionality.
+          for aggregated analytics. Specifically, we use Google Analytics 4 (Measurement ID:
+          G-LFHZ1BS835) to measure page views, navigation paths, and general device and browser
+          metrics so we can improve site performance. Google Analytics does not collect names, case
+          details, or what you type into our forms.
+        </p>
+        <p className="font-serifDisplay text-[16px] leading-[1.65]" style={{ color: INK_SOFT }}>
+          You can control or disable cookies through your browser settings - most browsers allow you
+          to block or delete cookies. You can also opt out of Google Analytics tracking across
+          websites by installing the{" "}
+          <a
+            href="https://tools.google.com/dlpage/gaoptout"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium underline underline-offset-2 transition hover:text-[#C9A24B]"
+            style={{ color: INK }}
+          >
+            Google Analytics Opt-out Browser Add-on
+          </a>
+          .
         </p>
         <CookieTable />
-        <DraftingNote>
-          If the firm adds additional third-party tools (e.g., live chat, embedded video, remarketing
-          pixels), update this table accordingly and consider implementing a cookie consent banner.
-        </DraftingNote>
       </div>
     ),
   },
