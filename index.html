@@ -23,13 +23,37 @@
 <link rel="preload" as="image" href="/assets/hero/dewnya-founder-cutout.avif" type="image/avif" />
 <link href="tailwind.css" rel="stylesheet" />
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LFHZ1BS835"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-LFHZ1BS835');
-</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LFHZ1BS835"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LFHZ1BS835');
+
+      document.addEventListener('click', function (e) {
+        var link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!link) return;
+        var href = (link.getAttribute('href') || '').trim().toLowerCase();
+        if (href.indexOf('tel:') === 0) {
+          gtag('event', 'phone_call_click', {
+            link_type: 'tel',
+            page_path: window.location.pathname
+          });
+        } else if (href.indexOf('sms:') === 0) {
+          gtag('event', 'sms_text_click', {
+            link_type: 'sms',
+            page_path: window.location.pathname
+          });
+        }
+      }, true);
+
+      document.addEventListener('submit', function () {
+        gtag('event', 'form_submit', {
+          form_source: 'native_form',
+          page_path: window.location.pathname
+        });
+      }, true);
+    </script>
 </head>
 <body>
 <div id="app"></div>
