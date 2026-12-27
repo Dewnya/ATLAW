@@ -106,7 +106,14 @@ export const IntakeModal = (): JSX.Element | null => {
               dir={form.dir}
               href={form.url}
               key={form.url}
-              onClick={closeIntakeModal}
+              onClick={() => {
+                  const w = window as Window & { gtag?: (...args: unknown[]) => void };
+                  w.gtag?.("event", "form_submit", {
+                    form_language: form.lang,
+                    page_path: window.location.pathname,
+                  });
+                  closeIntakeModal();
+                }}
               rel="noopener noreferrer"
               target="_blank"
             >
