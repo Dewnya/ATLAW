@@ -108,7 +108,7 @@ export const IntakeModal = (): JSX.Element | null => {
               key={form.url}
               onClick={() => {
                   const w = window as Window & { gtag?: (...args: unknown[]) => void };
-                  w.gtag?.("event", "form_submit", {
+                  w.gtag?.("event", "intake_form_open", {
                     form_language: form.lang,
                     page_path: window.location.pathname,
                   });
