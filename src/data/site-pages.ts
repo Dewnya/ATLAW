@@ -1,11 +1,12 @@
 import { hasCityContent, hasHubContent, hasPracticeContent } from "../content";
+import { blogBySlug } from "./blog";
 import { cityBySlug } from "./cities";
 import { practiceAreaBySlug } from "./practice/pi";
 import { practiceEntry } from "./practice/pi/registry";
 import { practiceHasPage } from "./practice/pages";
 import { resourceEntry, resourceRegistry } from "./resources";
 
-const STATIC = new Set(["/", "/about", "/team", "/contact", "/news", "/areas-served", "/privacy", "/terms", "/site-map", "/personal-injury"]);
+const STATIC = new Set(["/", "/about", "/team", "/contact", "/blog", "/news", "/areas-served", "/privacy", "/terms", "/site-map", "/personal-injury"]);
 
 /**
  * Whether this build serves a page at an internal path. A production build
@@ -19,6 +20,7 @@ export const pageInThisBuild = (href: string): boolean => {
   if (resourceRegistry.some((r) => r.path === path && hasPracticeContent(r.slug))) return true;
   const [, section, slug, city] = path.split("/");
   if (!section || !slug) return false;
+  if (section === "blog") return !city && Boolean(blogBySlug(slug));
   if (section === "resources") return !city && Boolean(resourceEntry(slug)) && hasPracticeContent(slug);
   if (section === "areas-served") return !city && hasHubContent(slug);
   if (section !== "personal-injury" && section !== "disability") return false;
