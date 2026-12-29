@@ -36,6 +36,7 @@ export interface BlogPost {
   dateDisplay: string;
   readTime: string;
   author: string;
+  reviewedBy?: string;
   excerpt: string;
   /** 45–60 word AEO direct-answer lead displayed at the top of the post. */
   directAnswer: string;
@@ -56,7 +57,8 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-27",
     dateDisplay: "December 27, 2026",
     readTime: "6 min read",
-    author: "Reviewed by Dewnya A. Bazzi, Esq.",
+    author: "AT Law Group",
+    reviewedBy: "Dewnya A. Bazzi, Esq.",
     excerpt:
       "Michigan No-Fault PIP insurance generally covers chiropractic care after a car accident under MCL 500.3107 when treatment is reasonably necessary, crash-related, and within licensed scope.",
     directAnswer:
