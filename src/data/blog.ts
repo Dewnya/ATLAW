@@ -55,7 +55,7 @@ export const blogPosts: BlogPost[] = [
       "Learn how Michigan No-Fault PIP covers a chiropractor after a car accident under MCL 500.3107, what's covered, costs, and how treatment impacts your claim.",
     category: "Auto Accidents",
     date: "2026-12-27",
-    dateDisplay: "December 27, 2026",
+    dateDisplay: "December 30, 2026",
     readTime: "6 min read",
     author: "AT Law Group",
     reviewedBy: "Dewnya A. Bazzi, Esq.",
