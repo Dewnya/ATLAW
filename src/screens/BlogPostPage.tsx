@@ -42,6 +42,20 @@ export const BlogPostPage = (): JSX.Element => {
         name: post.author,
         url: siteUrl,
       },
+      ...(post.reviewedBy
+        ? {
+            reviewedBy: {
+              "@type": "Person",
+              name: post.reviewedBy,
+              jobTitle: "Principal Attorney",
+              worksFor: {
+                "@type": "LegalService",
+                name: "AT Law Group, PLLC",
+                url: siteUrl,
+              },
+            },
+          }
+        : {}),
       publisher: {
         "@type": "LegalService",
         name: "AT Law Group, PLLC",
@@ -106,8 +120,10 @@ export const BlogPostPage = (): JSX.Element => {
             >
               {post.title}
             </h1>
-            <p className="mt-4 font-sans text-[14px] text-white/70">
-              By {post.author}
+           <p className="mt-4 font-sans text-[14px] text-white/70">
+              {post.reviewedBy
+                ? `Reviewed by ${post.reviewedBy}`
+                : `By ${post.author}`}
             </p>
           </div>
         </section>

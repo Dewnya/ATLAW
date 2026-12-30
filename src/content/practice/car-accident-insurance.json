@@ -376,12 +376,35 @@
         "v": " Wage loss and replacement services end three years after the crash date even if you are still disabled. Losses after that date are claimed from the at-fault driver."
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "whose-insurer-pays",
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "t": "text",
+      "v": "For a closer look at how PIP covers specific treatments like chiropractic visits, see our guide on "
+     },
+     {
+      "t": "link",
+      "href": "/blog/michigan-no-fault-insurance-chiropractor-after-car-accident",
+      "c": [
+       {
+        "t": "text",
+        "v": "Michigan No-Fault insurance coverage for a chiropractor after a car accident"
+       }
+      ]
+     },
+     {
+      "t": "text",
+      "v": "."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "whose-insurer-pays",
    "heading": "Whose insurer pays",
    "blocks": [
     {

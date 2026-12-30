@@ -1,6 +1,7 @@
 import { cityContentPages, hasPracticeContent } from "../content";
 import { cities } from "./cities";
 import { cityRegistry } from "./cities-registry";
+import { blogPosts } from "./blog";
 import { newsPosts } from "./news";
 import { practicesWithPages } from "./practice/pages";
 import { practiceAreaBySlug } from "./practice/pi";
@@ -45,12 +46,14 @@ export const siteMapMain: SiteMapLink[] = [
   { label: "About ATLAW", to: "/about" },
   { label: "Our Team", to: "/team" },
   { label: "Areas We Serve", to: "/areas-served" },
+  { label: "Blog", to: "/blog" },
   { label: "News", to: "/news" },
   { label: "Contact", to: "/contact" },
 ];
 
 export const siteMapResources = (): SiteMapLink[] => [
   ...resourceRegistry.filter((r) => hasPracticeContent(r.slug)).map((r) => ({ label: r.navLabel, to: resourceHref(r.slug) })),
+  ...blogPosts.map((b) => ({ label: b.title, to: `/blog/${b.slug}` })),
   ...newsPosts.map((n) => ({ label: n.title, to: `/news/${n.slug}` })),
   { label: "Privacy Policy", to: "/privacy" },
   { label: "Terms of Use", to: "/terms" },
