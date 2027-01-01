@@ -176,6 +176,14 @@ export const Footer = (): JSX.Element => {
                       &rarr;
                     </span>
                   </a>
+                  <div className="mt-2">
+                    <Link
+                      to="/personal-injury/dearborn"
+                      className="font-sans text-[13.5px] text-white/75 underline decoration-[#B88A2D]/50 underline-offset-4 transition hover:text-[#B88A2D]"
+                    >
+                      Dearborn personal injury lawyer
+                    </Link>
+                  </div>
                 </div>
               </div>
 
