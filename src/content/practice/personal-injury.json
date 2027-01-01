@@ -28,9 +28,23 @@
    "t": "p",
    "c": [
     {
-     "t": "text",
-     "v": "ATLAW is a personal injury law firm in Dearborn, founded by Dewnya Bazzi. In 13 years the firm has handled more than 10,000 cases and recovered more than $100 million for clients in Wayne, Oakland, Macomb, and Washtenaw counties. Consultations are free and available in English, Arabic, French, Mandarin, Urdu, and Spanish, and we take injury cases on contingency: no fee unless we recover money for you."
-    }
+    "t": "text",
+    "v": "ATLAW is a personal injury law firm in Dearborn, founded by Dewnya Bazzi. In 13 years the firm has handled more than 10,000 cases and recovered more than $100 million for clients in Wayne, Oakland, Macomb, and Washtenaw counties. Consultations are free and available in English, Arabic, French, Mandarin, Urdu, and Spanish, and we take injury cases on contingency: no fee unless we recover money for you. See our "
+   },
+   {
+    "t": "link",
+    "href": "/personal-injury/dearborn",
+    "c": [
+     {
+      "t": "text",
+      "v": "Dearborn personal injury lawyer page"
+     }
+    ]
+   },
+   {
+    "t": "text",
+    "v": " for local details."
+   }
    ]
   }
  ],
