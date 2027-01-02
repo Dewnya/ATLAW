@@ -1,6 +1,7 @@
 {
   "cleanUrls": true,
   "redirects": [
+    { "source": "/our-people/dewnya-bazzi", "destination": "/about", "statusCode": 301 },
     { "source": "/our-people/:slug*", "destination": "/team", "statusCode": 301 },
     { "source": "/our-team", "destination": "/team", "statusCode": 301 },
     { "source": "/-Haus", "destination": "/", "statusCode": 301 },
@@ -12,6 +13,7 @@
     { "source": "/practice-areas/workers-compensation", "destination": "/personal-injury/workers-compensation", "statusCode": 301 },
     { "source": "/practice-areas/:path*", "destination": "/", "statusCode": 301 },
     { "source": "/litigation/injury-litigation", "destination": "/personal-injury", "statusCode": 301 },
+    { "source": "/litigation/plaintiff-injury-litigation", "destination": "/personal-injury", "statusCode": 301 },
     { "source": "/litigation/:path*", "destination": "/", "statusCode": 301 },
     { "source": "/advisory/:path*", "destination": "/", "statusCode": 301 },
     { "source": "/transactions/:path*", "destination": "/", "statusCode": 301 },
